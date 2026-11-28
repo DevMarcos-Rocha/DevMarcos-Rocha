@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou o Marcos Felipe!
+# Olá, eu sou o Marcos Felipe!
 
 **Infraestrutura & Back-end Python** · IA Generativa · Cloud · DevOps
 
